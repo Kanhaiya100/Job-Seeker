@@ -1,0 +1,133 @@
+{
+  "identity": "E1",
+  "theme_strategy": "Dark Mode Focused",
+  "design_philosophy": {
+    "core_principles": [
+      "Fusion over Imitation: Mix Tech Utility with Editorial Elegance",
+      "Emotion First: Trust, Professionalism, and Forward-Thinking",
+      "Content is King: Data and Listings must be scannable but beautiful",
+      "Negative Space: Use generous padding to prevent 'dashboard fatigue'",
+      "Contrast: High contrast for text, subtle contrast for containers"
+    ],
+    "anti_patterns": [
+      "Purple/Teal for primary CTAs (Use Electric Blue or Monochrome)",
+      "Inter everywhere (Use Manrope for Headings)",
+      "Center-Everything (Use Asymmetry)",
+      "Gradient Overload (Use subtle noise/texture instead)"
+    ]
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Manrope, sans-serif",
+      "body": "Inter, sans-serif",
+      "code": "JetBrains Mono, monospace"
+    },
+    "weights": {
+      "headings": "font-bold (700) or font-extrabold (800)",
+      "body": "font-normal (400) or font-medium (500)"
+    },
+    "usage_rules": [
+      "Headings > 32px must use tracking-tight",
+      "Overlines/Labels must be Uppercase + tracking-widest + text-xs",
+      "Line height: leading-none for headers, leading-relaxed for body"
+    ]
+  },
+  "colors": {
+    "palette_name": "Archetype 2: The Performance Pro (Dark Edition)",
+    "backgrounds": {
+      "app_bg": "#020617",
+      "card_bg": "#0F172A",
+      "sidebar_bg": "#020617",
+      "input_bg": "#1E293B"
+    },
+    "text": {
+      "primary": "#F8FAFC",
+      "secondary": "#94A3B8",
+      "muted": "#64748B"
+    },
+    "accents": {
+      "primary": "#3B82F6",
+      "primary_hover": "#2563EB",
+      "secondary": "#8B5CF6",
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444"
+    },
+    "borders": {
+      "default": "#1E293B",
+      "active": "#3B82F6"
+    },
+    "gradients": {
+      "hero_glow": "radial-gradient(circle at 50% 0%, rgba(59, 130, 246, 0.15) 0%, transparent 50%)"
+    }
+  },
+  "layout_strategies": {
+    "spacing_scale": "Tailwind Scale (p-4, p-6, p-8, p-12, p-16)",
+    "container_padding": "px-4 md:px-8 lg:px-12",
+    "grids": {
+      "marketing_hero": "Grid 'Tetris' Mode: grid-cols-1 md:grid-cols-12 gap-8",
+      "job_listing": "Flex-col gap-4 (List View) or Grid cols-1 md:cols-2 lg:cols-3 (Card View)",
+      "admin_dashboard": "High Density Grid: grid-cols-1 md:grid-cols-4 gap-6"
+    },
+    "z_index": {
+      "toast": 50,
+      "modal": 40,
+      "dropdown": 30,
+      "sticky_nav": 20,
+      "default": 1
+    }
+  },
+  "components": {
+    "buttons": {
+      "style": "Pill-shaped or Rounded-md",
+      "interaction": "transform active:scale-95 transition-all duration-200",
+      "primary": "bg-primary text-white hover:bg-primary/90 shadow-[0_0_15px_rgba(59,130,246,0.5)]",
+      "secondary": "bg-secondary/10 text-secondary-foreground hover:bg-secondary/20 border border-secondary/20"
+    },
+    "cards": {
+      "style": "Glassmorphism Lite",
+      "classes": "bg-card/50 backdrop-blur-sm border border-white/5 hover:border-white/10 transition-colors",
+      "shadow": "shadow-lg shadow-black/20"
+    },
+    "inputs": {
+      "style": "Flat & Solid",
+      "classes": "bg-input/50 border-transparent focus:border-primary focus:ring-1 focus:ring-primary transition-all"
+    },
+    "adsense_placeholder": {
+      "style": "Skeleton Box",
+      "classes": "w-full h-[250px] bg-muted/20 animate-pulse rounded-lg flex items-center justify-center text-muted-foreground text-sm border border-dashed border-muted"
+    }
+  },
+  "assets": {
+    "icons_library": "lucide-react",
+    "image_urls": {
+      "hero_background": "https://images.unsplash.com/photo-1694702730868-a34da58c1427?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "course_thumbnails": [
+        "https://images.unsplash.com/photo-1608306448197-e83633f1261c?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "https://images.unsplash.com/photo-1617042375876-a13e36732a04?crop=entropy&cs=srgb&fm=jpg&q=85"
+      ],
+      "job_company_logos": [
+        "https://images.unsplash.com/photo-1561382781-76dd6a2ce0b6?crop=entropy&cs=srgb&fm=jpg&q=85"
+      ],
+      "admin_profile": "https://images.unsplash.com/photo-1582192904915-d89c7250b235?crop=entropy&cs=srgb&fm=jpg&q=85"
+    }
+  },
+  "motion": {
+    "library": "framer-motion",
+    "transitions": {
+      "page_load": "initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.3 }}",
+      "hover_lift": "whileHover={{ y: -4 }} transition={{ type: 'spring', stiffness: 300 }}"
+    }
+  },
+  "universal_guidelines": [
+    "DO NOT use gradients for text unless it's a very subtle shine.",
+    "DO NOT use pure black (#000000) for backgrounds; use #020617 or #0A0A0A.",
+    "Ensure all interactive elements have a data-testid attribute.",
+    "Use 'sonner' for toast notifications.",
+    "Use 'lucide-react' for icons.",
+    "For the Admin Dashboard, prioritize density and data visibility over artistic whitespace.",
+    "For the Public Pages, prioritize storytelling and visual impact.",
+    "AdSense placeholders must be clearly marked but visually integrated (not ugly gray boxes)."
+  ],
+  "instructions_to_main_agent": "You are building a hybrid app. The public side is a marketing/listing site. The admin side is a functional dashboard. Keep the visual identity consistent (fonts, colors) but adapt the layout density. Use the provided image URLs for placeholders. Implement Firebase Auth and Firestore as the backend. Ensure the app is responsive and production-ready."
+}
